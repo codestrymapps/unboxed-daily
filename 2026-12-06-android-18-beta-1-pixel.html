@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Android 18 Beta 1 Arrives Months Early for Pixel Phones, With a Rethink of Background Memory · Unboxed Daily</title><meta name="description" content="Google has released the first Android 18 beta for Pixel phones about two months earlier than last year&#x27;s, and its headline change caps how much memory background services can hold."><link rel="canonical" href="https://codestrymapps.github.io/unboxed-daily/2026-12-06-android-18-beta-1-pixel.html"><meta property="og:site_name" content="Unboxed Daily"><meta property="og:type" content="article"><meta property="og:url" content="https://codestrymapps.github.io/unboxed-daily/2026-12-06-android-18-beta-1-pixel.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://codestrymapps.github.io/unboxed-daily/images/2026-12-06-android-18-beta-1-pixel.jpg"><meta name="twitter:image" content="https://codestrymapps.github.io/unboxed-daily/images/2026-12-06-android-18-beta-1-pixel.jpg"><meta property="og:title" content="Android 18 Beta 1 Arrives Months Early for Pixel Phones, With a Rethink of Background Memory · Unboxed Daily"><meta property="og:description" content="Google has released the first Android 18 beta for Pixel phones about two months earlier than last year&#x27;s, and its headline change caps how much memory background services can hold."><link rel="alternate" type="application/rss+xml" title="Unboxed Daily" href="feed.xml"><link rel="icon" href="data:image/svg+xml,<svg width=%2226%22 height=%2226%22 viewBox=%220 0 26 26%22 aria-hidden=%22true%22><path d=%22M13 2 24 7.5v11L13 24 2 18.5v-11ZM2 7.5 13 13l11-5.5M13 13v11%22 fill=%22none%22 stroke=%22%232b7fff%22 stroke-width=%222.2%22 stroke-linejoin=%22round%22/></svg>"><style>
+:root { --ink:#0b0d12; --fg:#14161c; --muted:#5f6472; --bg:#f4f5f7; --card:#fff; --line:#e3e5ea;
+        --accent:#2b7fff; --accent2:#00b4ff; --radius:16px; }
+@media (prefers-color-scheme: dark) { :root { --fg:#eceef3; --muted:#9aa0ad; --bg:#0e1015; --card:#171a21; --line:#262a33; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+a { color:inherit; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+/* Header */
+.masthead { background:var(--ink); color:#fff; position:sticky; top:0; z-index:10; }
+.masthead .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; letter-spacing:.08em;
+         text-transform:uppercase; font-size:17px; }
+.brand svg { display:block; }
+.brand .amp { color:var(--accent); }
+.masthead nav a { color:#c9ccd6; text-decoration:none; font-size:14px; margin-left:22px; }
+.masthead nav a:hover { color:#fff; }
+
+/* Front page */
+.hero-intro { padding:42px 0 8px; }
+.hero-intro h1 { font-size:clamp(28px, 4vw, 44px); line-height:1.1; margin:0; letter-spacing:-.02em; }
+.hero-intro p { color:var(--muted); margin:.5rem 0 0; font-size:18px; }
+.featured { display:grid; grid-template-columns:1.25fr 1fr; background:var(--card); border-radius:var(--radius);
+            overflow:hidden; text-decoration:none; margin:28px 0; box-shadow:0 1px 2px rgba(0,0,0,.05), 0 10px 30px rgba(15,20,40,.08);
+            transition:transform .2s ease, box-shadow .2s ease; }
+.featured:hover, .card:hover { transform:translateY(-3px); box-shadow:0 2px 4px rgba(0,0,0,.06), 0 16px 40px rgba(15,20,40,.14); }
+.featured .art svg { width:100%; height:100%; min-height:320px; display:block; }
+.featured .body { padding:34px 36px; display:flex; flex-direction:column; justify-content:center; }
+.featured h2 { font-size:clamp(24px, 2.6vw, 34px); line-height:1.15; margin:.6rem 0; letter-spacing:-.015em; }
+.featured p { color:var(--muted); margin:0; font-size:17px; }
+.label { display:inline-flex; gap:8px; align-items:center; font-size:12px; font-weight:700; letter-spacing:.08em;
+         text-transform:uppercase; color:var(--accent); }
+.label .dot { color:var(--muted); font-weight:500; letter-spacing:0; text-transform:none; }
+.section-title { font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);
+                 margin:36px 0 14px; display:flex; align-items:center; gap:12px; }
+.section-title::after { content:""; flex:1; height:1px; background:var(--line); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:22px; }
+.card { background:var(--card); border-radius:var(--radius); overflow:hidden; text-decoration:none; display:flex;
+        flex-direction:column; box-shadow:0 1px 2px rgba(0,0,0,.05), 0 6px 20px rgba(15,20,40,.06);
+        transition:transform .2s ease, box-shadow .2s ease; }
+.card .art svg, .card .art img { width:100%; height:170px; display:block; object-fit:cover; }
+.featured .art { position:relative; min-height:400px; }
+.featured .art img, .featured .art svg { position:absolute; inset:0; width:100%; height:100%; min-height:0; display:block;
+  object-fit:cover; object-position:center 25%; }
+.card .art img { object-position:center 25%; }
+.credit { font-size:11px; }
+.credit a { color:rgba(255,255,255,.75); text-decoration:none; }
+.credit a:hover { text-decoration:underline; }
+.card .body { padding:18px 20px 22px; }
+.card h3 { font-size:19px; line-height:1.25; margin:.45rem 0 .4rem; }
+.card p { color:var(--muted); margin:0; font-size:15px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.chip { display:inline-block; font-size:12px; font-weight:600; padding:3px 10px; border-radius:999px;
+        background:color-mix(in srgb, var(--accent2) 12%, transparent); color:var(--accent2); margin:0 6px 6px 0; text-decoration:none; }
+
+/* Article */
+.article-hero { background:var(--ink); color:#fff; }
+.article-hero .inner { max-width:1120px; margin:0 auto; display:grid; grid-template-columns:1.15fr .85fr; min-height:440px; }
+.article-hero .text { padding:48px 40px 48px 24px; display:flex; flex-direction:column; justify-content:center; }
+.article-hero .art { position:relative; overflow:hidden; }
+.article-hero .art img, .article-hero .art svg { position:absolute; inset:0; width:100%; height:100%; display:block;
+  object-fit:cover; object-position:center 20%; }
+.article-hero h1 { font-size:clamp(28px, 3.6vw, 46px); line-height:1.1; margin:.6rem 0 0; letter-spacing:-.02em; }
+.article-hero .credit { position:absolute; left:0; right:0; bottom:0; padding:18px 12px 8px; text-align:right;
+  background:linear-gradient(180deg, transparent, rgba(0,0,0,.55)); }
+.article-hero .label { color:#ffd1da; }
+.article-hero .label .dot { color:#d7dae3; }
+.article { max-width:720px; margin:0 auto; padding:34px 24px 10px; font:19px/1.75 Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+.article .lede { font:500 21px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--muted); margin:0 0 1.6rem; }
+.article h2 { font:800 26px/1.25 system-ui, -apple-system, 'Segoe UI', sans-serif; margin:2.2rem 0 .6rem; letter-spacing:-.01em; }
+.article h3 { font:700 20px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; margin:1.8rem 0 .5rem; }
+.article a { color:var(--accent2); }
+.article blockquote { margin:1.6rem 0; padding:.2rem 0 .2rem 1.2rem; border-left:4px solid var(--accent); font-style:italic; color:var(--muted); }
+.article ul, .article ol { padding-left:1.3rem; }
+.article li { margin:.35rem 0; }
+.tags-row { max-width:720px; margin:0 auto; padding:0 24px 20px; }
+.back { display:inline-block; margin:10px 0 40px; font-size:15px; font-weight:600; color:var(--accent2); text-decoration:none; }
+
+/* Footer */
+footer { background:var(--ink); color:#9aa0ad; margin-top:60px; font-size:14px; }
+footer .wrap { padding:34px 24px 46px; display:flex; flex-wrap:wrap; gap:16px 40px; justify-content:space-between; }
+footer strong { color:#fff; letter-spacing:.08em; text-transform:uppercase; }
+footer a { color:#c9ccd6; }
+.about { max-width:720px; margin:0 auto; padding:40px 24px; font-size:18px; }
+.about h1 { font-size:40px; letter-spacing:-.02em; margin:0 0 1rem; }
+
+@media (max-width:820px) {
+  .featured { grid-template-columns:1fr; }
+  .featured .art { min-height:240px; }
+  .featured .body { padding:24px; }
+  .article-hero .inner { grid-template-columns:1fr; min-height:0; }
+  .article-hero .art { height:300px; order:-1; }
+  .article-hero .text { padding:28px 24px 34px; }
+  .masthead nav a { margin-left:14px; }
+}
+</style></head><body><header class="masthead"><div class="wrap"><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 24 7.5v11L13 24 2 18.5v-11ZM2 7.5 13 13l11-5.5M13 13v11" fill="none" stroke="#2b7fff" stroke-width="2.2" stroke-linejoin="round"/></svg>Unboxed <span class="amp">Daily</span></a><nav><a href="index.html">Latest</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav></div></header><section class="article-hero"><div class="inner"><div class="text"><span class="label">Android 18 <span class="dot">06/12/2026 · 5 min read</span></span><h1>Android 18 Beta 1 Arrives Months Early for Pixel Phones, With a Rethink of Background Memory</h1></div><div class="art"><img src="images/2026-12-06-android-18-beta-1-pixel.jpg" alt="Google Pixel 10" loading="lazy"><div class="credit"><a href="https://commons.wikimedia.org/wiki/File:Google_Pixel_4A,_Hillegersberg,_Rotterdam_(2021)_10.jpg" target="_blank" rel="noopener">Photo: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern / Wikimedia Commons, CC BY-SA 4.0</a></div></div></div></section><article class="article"><p class="lede">Google has released the first Android 18 beta for Pixel phones about two months earlier than last year's, and its headline change caps how much memory background services can hold.</p><p>Google has opened the first public beta of Android 18 to Pixel owners, and it came much sooner than expected. The previous version, Android 17, did not reach its first beta until February. This one went out in early December. The main change in Beta 1 is not a new look. It changes how Android handles apps running in the background, which could affect battery life and smoothness on every Android phone once it is finished.</p>
+<p>If you own a Pixel 7 or newer, you can install it today. Most people should wait, though, and the reasons are below.</p>
+<h2>What happened</h2>
+<p>Google announced Android 18 Beta 1 in an Android Developers blog post dated December 4, 2026. The official release notes give the build date as December 3. The build is DP21.261120.006 with the November 2026 security patch, and it targets API level 38. According to 9to5Google, the internal dessert codename is "daifuku."</p>
+<p>Google has never followed one fixed beta schedule, but this is an early start. 9to5Google pointed out that Android 17 Beta 1 arrived in February. Google says Android 18 betas will now come every two weeks, alongside the last builds of the Android 17 QPR3 beta.</p>
+<h2>Which phones get it</h2>
+<p>Google's own pages say only "eligible Pixel devices." Other outlets have listed which phones qualify. 9to5Google lists 22 models with system images available:</p>
+<ul>
+<li>Pixel 7, 7 Pro and 7a</li>
+<li>The original Pixel Fold and the Pixel Tablet</li>
+<li>The Pixel 8, 9 and 10 families, including the a-series and Pro Fold models</li>
+<li>The Pixel 11, 11 Pro, 11 Pro XL and 11 Pro Fold</li>
+</ul>
+<p>Droid Life summed it up as the Pixel 7 series through the Pixel 11 series and said the Pixel 6a "appears to be cutoff." Owners of other brands' phones will have to wait until those manufacturers start their own beta programs. Developers without a Pixel can use 64-bit emulator images.</p>
+<h2>The big change: soft memory limits for background work</h2>
+<p>The feature Google puts first is a set of per-process "soft" memory limits for background services. A background service is an app process doing work, such as syncing data, playing music or tracking location, with no visible screen.</p>
+<p>Google says the limits scale with the type of service and the amount of RAM in the phone. It has not published the actual numbers. When a service goes over its limit, Android does not kill it. Instead the system pushes rarely used data out of memory and compresses idle memory into zRAM, a compressed area of RAM. "Crossing a soft limit will not terminate your app on its own," Google's developer blog says. The service slows down only if its own working memory keeps growing past the limit.</p>
+<p>Some things are exempt. Anything with a visible interface, including split-screen and picture-in-picture windows, is not limited. Neither are services using the camera, microphone or phone calls. Services that sync data, play media, track location, talk to connected devices, and apps that listen to notifications are covered. 9to5Google and Droid Life both note that the limits are being rolled out gradually over several beta builds, so Beta 1 testers may not see the full effect yet.</p>
+<p>For phone owners, the goal is fewer misbehaving background apps that slow down the rest of the phone. That benefit depends on how strict the final limits are and how app developers respond. Neither is known yet.</p>
+<h2>What else is in Beta 1</h2>
+<p>Most of the other changes are for developers, but a few will show up for regular users eventually:</p>
+<ul>
+<li><strong>Photo picker:</strong> apps can ask for pictures in a "supported format," and HEIF/HEIC images are converted to JPEG automatically. The embedded picker also gets an inline camera tile.</li>
+<li><strong>Image decoding:</strong> the PNG image decoder in Android's Skia graphics engine is now written in Rust instead of using the old libpng library. 9to5Google and Google both list this change.</li>
+<li><strong>Web apps and health:</strong> a Web App Installer is turned on by default, and Health Connect gets an in-app permission screen.</li>
+<li><strong>Desktop and fonts:</strong> improvements to desktop windowing and a standard way to customize the default system font.</li>
+<li><strong>Sharing privacy:</strong> a tighter rule on implicit file-access grants when apps share content or capture photos. Google says Beta 1 does not enforce it yet.</li>
+</ul>
+<h2>Should you install it?</h2>
+<p>You opt in through Google's Android Beta Program site, or flash the build with the Android Flash Tool. The release notes list two known issues. One affects developers building against the new SDK. The other is that Microsoft Teams freezes on its welcome screen after you tap "Get started." Anyone who relies on Teams at work should take note.</p>
+<p>There is one more catch. Pixels already on the Android 17 QPR3 beta should not install Android 18 Beta 1 if they want to go back to stable software. Google says those testers should opt out, ignore the downgrade update that appears, and wait for stable QPR3. Android Sage expects stable QPR3 in March.</p>
+<h2>Open questions</h2>
+<ul>
+<li><strong>When does the final version ship?</strong> Google targets "Platform Stability," the point where APIs are final, for February. It has not given a public release date. Droid Life expects the main release in the second quarter, as with Android 16 and 17.</li>
+<li><strong>How strict are the memory limits?</strong> Google has not published the thresholds, and they are still being rolled out.</li>
+<li><strong>The Pixel 7 question.</strong> Android Sage's article lists the Pixel 7 as eligible but also says Pixel 7 phones "will receive Android 17." Its device list and that sentence contradict each other. 9to5Google and Droid Life both include the Pixel 7.</li>
+</ul>
+<h2>What to watch next</h2>
+<p>Beta 2 should arrive in about two weeks if Google keeps to the new schedule. Watch for the background memory limits reaching more devices, and for early reports from testers on battery life and apps reloading. Platform Stability in February will show how much of this reaches the final Android 18 release.</p>
+<h2>Sources</h2>
+<ul>
+<li>Android Developers Blog, "The first beta of Android 18": <a href="https://developer.android.com/about/versions/18/blog-beta1" target="_blank" rel="noopener">https://developer.android.com/about/versions/18/blog-beta1</a></li>
+<li>Android Developers, Android 18 release notes: <a href="https://developer.android.com/about/versions/18/release-notes" target="_blank" rel="noopener">https://developer.android.com/about/versions/18/release-notes</a></li>
+<li>9to5Google: <a href="https://9to5google.com/2026/12/04/android-18-beta-1-pixel/" target="_blank" rel="noopener">https://9to5google.com/2026/12/04/android-18-beta-1-pixel/</a></li>
+<li>Droid Life: <a href="https://www.droid-life.com/2026/12/04/android-18-goes-official/" target="_blank" rel="noopener">https://www.droid-life.com/2026/12/04/android-18-goes-official/</a></li>
+<li>Android Sage: <a href="https://www.androidsage.com/2026/12/05/android-18-beta-1-released-downloads-and-whats-new/" target="_blank" rel="noopener">https://www.androidsage.com/2026/12/05/android-18-beta-1-released-downloads-and-whats-new/</a></li>
+</ul></article><div class="tags-row"><span class="chip">Android 18</span><span class="chip">Google Pixel</span><span class="chip">Android beta</span><span class="chip">smartphones</span><span class="chip">software update</span><br><a class="back" href="index.html">← All stories</a></div><footer><div class="wrap"><div><strong>Unboxed Daily</strong><br>The day&#x27;s biggest gadget &amp; tech news, unboxed.</div><div>Articles are written with the help of AI. Sources are listed under each one.<br><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="feed.xml">RSS</a></div></div></footer></body></html>
