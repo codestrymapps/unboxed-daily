@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Apple&#x27;s HomeView Can Now Run ChatGPT and Claude, Once Your iPhone Catches Up · Unboxed Daily</title><meta name="description" content="HomeView 27.3 adds third-party AI apps, a Soundscapes app and a smart lock fix to Apple&#x27;s $299 home display, but the AI apps also need iOS 27.3 on your iPhone."><link rel="canonical" href="https://codestrymapps.github.io/unboxed-daily/2026-12-11-apple-homeview-27-3-ai-apps.html"><meta property="og:site_name" content="Unboxed Daily"><meta property="og:type" content="article"><meta property="og:url" content="https://codestrymapps.github.io/unboxed-daily/2026-12-11-apple-homeview-27-3-ai-apps.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://codestrymapps.github.io/unboxed-daily/images/2026-12-11-apple-homeview-27-3-ai-apps.jpg"><meta name="twitter:image" content="https://codestrymapps.github.io/unboxed-daily/images/2026-12-11-apple-homeview-27-3-ai-apps.jpg"><meta property="og:title" content="Apple&#x27;s HomeView Can Now Run ChatGPT and Claude, Once Your iPhone Catches Up · Unboxed Daily"><meta property="og:description" content="HomeView 27.3 adds third-party AI apps, a Soundscapes app and a smart lock fix to Apple&#x27;s $299 home display, but the AI apps also need iOS 27.3 on your iPhone."><link rel="alternate" type="application/rss+xml" title="Unboxed Daily" href="feed.xml"><link rel="icon" href="data:image/svg+xml,<svg width=%2226%22 height=%2226%22 viewBox=%220 0 26 26%22 aria-hidden=%22true%22><path d=%22M13 2 24 7.5v11L13 24 2 18.5v-11ZM2 7.5 13 13l11-5.5M13 13v11%22 fill=%22none%22 stroke=%22%232b7fff%22 stroke-width=%222.2%22 stroke-linejoin=%22round%22/></svg>"><style>
+:root { --ink:#0b0d12; --fg:#14161c; --muted:#5f6472; --bg:#f4f5f7; --card:#fff; --line:#e3e5ea;
+        --accent:#2b7fff; --accent2:#00b4ff; --radius:16px; }
+@media (prefers-color-scheme: dark) { :root { --fg:#eceef3; --muted:#9aa0ad; --bg:#0e1015; --card:#171a21; --line:#262a33; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+a { color:inherit; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+/* Header */
+.masthead { background:var(--ink); color:#fff; position:sticky; top:0; z-index:10; }
+.masthead .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; letter-spacing:.08em;
+         text-transform:uppercase; font-size:17px; }
+.brand svg { display:block; }
+.brand .amp { color:var(--accent); }
+.masthead nav a { color:#c9ccd6; text-decoration:none; font-size:14px; margin-left:22px; }
+.masthead nav a:hover { color:#fff; }
+
+/* Front page */
+.hero-intro { padding:42px 0 8px; }
+.hero-intro h1 { font-size:clamp(28px, 4vw, 44px); line-height:1.1; margin:0; letter-spacing:-.02em; }
+.hero-intro p { color:var(--muted); margin:.5rem 0 0; font-size:18px; }
+.featured { display:grid; grid-template-columns:1.25fr 1fr; background:var(--card); border-radius:var(--radius);
+            overflow:hidden; text-decoration:none; margin:28px 0; box-shadow:0 1px 2px rgba(0,0,0,.05), 0 10px 30px rgba(15,20,40,.08);
+            transition:transform .2s ease, box-shadow .2s ease; }
+.featured:hover, .card:hover { transform:translateY(-3px); box-shadow:0 2px 4px rgba(0,0,0,.06), 0 16px 40px rgba(15,20,40,.14); }
+.featured .art svg { width:100%; height:100%; min-height:320px; display:block; }
+.featured .body { padding:34px 36px; display:flex; flex-direction:column; justify-content:center; }
+.featured h2 { font-size:clamp(24px, 2.6vw, 34px); line-height:1.15; margin:.6rem 0; letter-spacing:-.015em; }
+.featured p { color:var(--muted); margin:0; font-size:17px; }
+.label { display:inline-flex; gap:8px; align-items:center; font-size:12px; font-weight:700; letter-spacing:.08em;
+         text-transform:uppercase; color:var(--accent); }
+.label .dot { color:var(--muted); font-weight:500; letter-spacing:0; text-transform:none; }
+.section-title { font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--muted);
+                 margin:36px 0 14px; display:flex; align-items:center; gap:12px; }
+.section-title::after { content:""; flex:1; height:1px; background:var(--line); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:22px; }
+.card { background:var(--card); border-radius:var(--radius); overflow:hidden; text-decoration:none; display:flex;
+        flex-direction:column; box-shadow:0 1px 2px rgba(0,0,0,.05), 0 6px 20px rgba(15,20,40,.06);
+        transition:transform .2s ease, box-shadow .2s ease; }
+.card .art svg, .card .art img { width:100%; height:170px; display:block; object-fit:cover; }
+.featured .art { position:relative; min-height:400px; }
+.featured .art img, .featured .art svg { position:absolute; inset:0; width:100%; height:100%; min-height:0; display:block;
+  object-fit:cover; object-position:center 25%; }
+.card .art img { object-position:center 25%; }
+.credit { font-size:11px; }
+.credit a { color:rgba(255,255,255,.75); text-decoration:none; }
+.credit a:hover { text-decoration:underline; }
+.card .body { padding:18px 20px 22px; }
+.card h3 { font-size:19px; line-height:1.25; margin:.45rem 0 .4rem; }
+.card p { color:var(--muted); margin:0; font-size:15px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.chip { display:inline-block; font-size:12px; font-weight:600; padding:3px 10px; border-radius:999px;
+        background:color-mix(in srgb, var(--accent2) 12%, transparent); color:var(--accent2); margin:0 6px 6px 0; text-decoration:none; }
+
+/* Article */
+.article-hero { background:var(--ink); color:#fff; }
+.article-hero .inner { max-width:1120px; margin:0 auto; display:grid; grid-template-columns:1.15fr .85fr; min-height:440px; }
+.article-hero .text { padding:48px 40px 48px 24px; display:flex; flex-direction:column; justify-content:center; }
+.article-hero .art { position:relative; overflow:hidden; }
+.article-hero .art img, .article-hero .art svg { position:absolute; inset:0; width:100%; height:100%; display:block;
+  object-fit:cover; object-position:center 20%; }
+.article-hero h1 { font-size:clamp(28px, 3.6vw, 46px); line-height:1.1; margin:.6rem 0 0; letter-spacing:-.02em; }
+.article-hero .credit { position:absolute; left:0; right:0; bottom:0; padding:18px 12px 8px; text-align:right;
+  background:linear-gradient(180deg, transparent, rgba(0,0,0,.55)); }
+.article-hero .label { color:#ffd1da; }
+.article-hero .label .dot { color:#d7dae3; }
+.article { max-width:720px; margin:0 auto; padding:34px 24px 10px; font:19px/1.75 Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+.article .lede { font:500 21px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--muted); margin:0 0 1.6rem; }
+.article h2 { font:800 26px/1.25 system-ui, -apple-system, 'Segoe UI', sans-serif; margin:2.2rem 0 .6rem; letter-spacing:-.01em; }
+.article h3 { font:700 20px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; margin:1.8rem 0 .5rem; }
+.article a { color:var(--accent2); }
+.article blockquote { margin:1.6rem 0; padding:.2rem 0 .2rem 1.2rem; border-left:4px solid var(--accent); font-style:italic; color:var(--muted); }
+.article ul, .article ol { padding-left:1.3rem; }
+.article li { margin:.35rem 0; }
+.tags-row { max-width:720px; margin:0 auto; padding:0 24px 20px; }
+.back { display:inline-block; margin:10px 0 40px; font-size:15px; font-weight:600; color:var(--accent2); text-decoration:none; }
+
+/* Footer */
+footer { background:var(--ink); color:#9aa0ad; margin-top:60px; font-size:14px; }
+footer .wrap { padding:34px 24px 46px; display:flex; flex-wrap:wrap; gap:16px 40px; justify-content:space-between; }
+footer strong { color:#fff; letter-spacing:.08em; text-transform:uppercase; }
+footer a { color:#c9ccd6; }
+.about { max-width:720px; margin:0 auto; padding:40px 24px; font-size:18px; }
+.about h1 { font-size:40px; letter-spacing:-.02em; margin:0 0 1rem; }
+
+@media (max-width:820px) {
+  .featured { grid-template-columns:1fr; }
+  .featured .art { min-height:240px; }
+  .featured .body { padding:24px; }
+  .article-hero .inner { grid-template-columns:1fr; min-height:0; }
+  .article-hero .art { height:300px; order:-1; }
+  .article-hero .text { padding:28px 24px 34px; }
+  .masthead nav a { margin-left:14px; }
+}
+</style></head><body><header class="masthead"><div class="wrap"><a class="brand" href="index.html"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 24 7.5v11L13 24 2 18.5v-11ZM2 7.5 13 13l11-5.5M13 13v11" fill="none" stroke="#2b7fff" stroke-width="2.2" stroke-linejoin="round"/></svg>Unboxed <span class="amp">Daily</span></a><nav><a href="index.html">Latest</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav></div></header><section class="article-hero"><div class="inner"><div class="text"><span class="label">Apple <span class="dot">11/12/2026 · 3 min read</span></span><h1>Apple's HomeView Can Now Run ChatGPT and Claude, Once Your iPhone Catches Up</h1></div><div class="art"><img src="images/2026-12-11-apple-homeview-27-3-ai-apps.jpg" alt="Apple HomeView" loading="lazy"><div class="credit"><a href="https://commons.wikimedia.org/wiki/File:Event_in_Home_Farm_Orchard_at_Apple_Blossom_Day_2024-04-28.jpg" target="_blank" rel="noopener">Photo: Andy Li / Wikimedia Commons, CC0</a></div></div></div></section><article class="article"><p class="lede">HomeView 27.3 adds third-party AI apps, a Soundscapes app and a smart lock fix to Apple's $299 home display, but the AI apps also need iOS 27.3 on your iPhone.</p><p>Apple has released HomeView Software 27.3, an update that opens its new smart home display to AI assistants other than Siri. It also adds ambient soundscapes and fixes a problem with Siri and smart door locks.</p>
+<p>HomeView is only about a month old, having gone on sale on November 13. For anyone who bought the $299 display, this is a meaningful change: the screen on the wall or counter is no longer limited to Apple's own assistant for conversations.</p>
+<h2>What's new</h2>
+<p>According to Apple's release notes, dated December 10, supported third-party voice-based conversation apps now appear on HomeView automatically when it's connected to an iPhone running iOS 27.3 or later.</p>
+<p>Apple's notes don't name the apps. MacRumors reports that AI apps that already support CarPlay work on HomeView, and lists ChatGPT, Gemini, Grok, Claude, Copilot, Meta's Muse and Perplexity. 9to5Mac also names Claude, Gemini and ChatGPT.</p>
+<p>There's one limit to know about. MacRumors says there's no wake word for these assistants, so you have to open the app before you can talk to it. Siri remains the one you can simply call out to.</p>
+<p>The update also includes:</p>
+<ul>
+<li><strong>Soundscapes</strong>, a new app that plays ambient sounds and visuals. MacRumors lists fireplace, forest, night, ocean, rain, stream and soft noise.</li>
+<li><strong>Home Screen cleanup</strong>, with the option to remove apps you don't want there.</li>
+<li><strong>Siri changes</strong>, including a Siri icon on the Home Screen, support for requests that cover multiple accessories and scenes, and content restrictions that adjust as a child account's age changes.</li>
+</ul>
+<h2>The fix smart home owners should note</h2>
+<p>Apple says the update addresses an issue where Siri wouldn't open or unlock secure smart home accessories, such as door locks or garage doors. If you've been having that trouble, this is the reason to install it now rather than later.</p>
+<p>The notes also list fixes for Siri problems involving playlists, phone calls, cooking in Safari and Intercom messages.</p>
+<h2>The catch: your iPhone</h2>
+<p>HomeView 27.3 is out, but the AI apps depend on iOS 27.3, and that wasn't publicly available when the coverage was published. 9to5Mac said it was in beta testing and expected for everyone next week. MacRumors similarly expected it early next week.</p>
+<p>So if you update your HomeView today and don't see any third-party assistants, that's the likely reason, unless you're already running the iOS beta.</p>
+<h2>How to get it</h2>
+<p>You can install the update from the Settings app on the HomeView or through the Home app on your iPhone. Once iOS 27.3 arrives, update the paired phone too.</p>
+<p>The update comes quickly after launch. Gotechtor counts it as the third HomeView update in about two weeks. That outlet also said Apple hadn't published release notes, but Apple's support site now carries a set dated December 10.</p>
+<h2>Who's affected</h2>
+<p>The update is for owners of both versions of the product, the standard HomeView and the wall-mounted model. Apple's store lists each at $299. The wall-mounted version needs wired power and a compatible mount, both sold separately.</p>
+<p>For shoppers still deciding, the change widens what the display can do. If you already pay for or prefer another assistant, you may be able to use it on HomeView instead of relying only on Siri. That does assume you have an iPhone, since the feature runs through it.</p>
+<h2>Open questions</h2>
+<ul>
+<li><strong>How well will the AI apps work?</strong> A few early posts on the MacRumors forums described trouble getting ChatGPT and Meta's Muse to behave. Those are unconfirmed user reports from before iOS 27.3's public release.</li>
+<li><strong>What can they control?</strong> The release notes describe these as conversation apps. They don't say outside assistants can operate your lights or locks.</li>
+<li><strong>What about privacy?</strong> Using another company's assistant means dealing with that company's app and its terms, so check them before chatting in a shared family space.</li>
+</ul>
+<h2>What to watch next</h2>
+<p>The next date that matters is the public release of iOS 27.3, expected next week. That's when most HomeView owners will be able to try the outside assistants and find out whether opening an app first is a small step or a real annoyance in a kitchen where your hands are full.</p>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Apple Support (release notes): <a href="https://support.apple.com/en-us/127196" target="_blank" rel="noopener">https://support.apple.com/en-us/127196</a></li>
+<li>MacRumors: <a href="https://www.macrumors.com/2026/12/10/homeview-27-3-features/" target="_blank" rel="noopener">https://www.macrumors.com/2026/12/10/homeview-27-3-features/</a></li>
+<li>9to5Mac: <a href="https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/" target="_blank" rel="noopener">https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/</a></li>
+<li>Gotechtor: <a href="https://www.gotechtor.com/apple-homeview-27-3-software-update/" target="_blank" rel="noopener">https://www.gotechtor.com/apple-homeview-27-3-software-update/</a></li>
+<li>Apple: <a href="https://www.apple.com/apple-homeview/" target="_blank" rel="noopener">https://www.apple.com/apple-homeview/</a></li>
+</ul></article><div class="tags-row"><span class="chip">Apple</span><span class="chip">HomeView</span><span class="chip">smart home</span><span class="chip">Siri</span><span class="chip">AI apps</span><span class="chip">iOS 27.3</span><br><a class="back" href="index.html">← All stories</a></div><footer><div class="wrap"><div><strong>Unboxed Daily</strong><br>The day&#x27;s biggest gadget &amp; tech news, unboxed.</div><div>Articles are written with the help of AI. Sources are listed under each one.<br><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="feed.xml">RSS</a></div></div></footer></body></html>
