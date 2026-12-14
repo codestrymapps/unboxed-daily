@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://codestrymapps.github.io/unboxed-daily/sitemap.xml
